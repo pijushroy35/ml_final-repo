@@ -3,7 +3,13 @@ import pandas as pd
 import numpy as np
 import gradio as gr
 
-with open('lgr_model.pkl', 'rb') as file:
+import os
+import pickle
+
+BASE_DIR = os.path.dirname(__file__)
+MODEL_PATH = os.path.join(BASE_DIR, "lgr_model.pkl")
+
+with open(MODEL_PATH, "rb") as file:
     model = pickle.load(file)
 
 
