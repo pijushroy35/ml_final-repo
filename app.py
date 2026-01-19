@@ -6,6 +6,7 @@ import gradio as gr
 with open('lgr_model.pkl', 'rb') as file:
     model = pickle.load(file)
 
+
 mapping = {
     0: "Low Cost",
     1: "Medium Cost",
